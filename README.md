@@ -31,7 +31,7 @@ Application web / PWA d'organisation de voyages, portefeuille de cartes de rédu
   - **Aller** : `Jeudi 13 mai 2027` — `AF0777` (opéré par Air Corsica) Paris Orly `21h50` → Ajaccio `23h25` (même vol qu'Arthur et Matt).
   - **Retour** : `Lundi 17 mai 2027` — `AF7563` (Air France) Ajaccio `09h30` → Paris Orly `11h15` (même vol qu'Arthur et Matt).
   - Tarif Carte Week-End+ (`912766841` & `912766896`) : modifiable, remboursable (20 € de frais), 1 valise 23 kg chacun, sans assurance.
-  - **Émile** : billet émis le 10/12/2026 par téléphone, mêmes vols, dossier séparé (référence et n° de billet dans le 🔒 coffre). ⚠️ Émis au nom « Vincent Lefevre » : vérifier la concordance avec sa pièce d'identité.
+  - **Émile** : billet émis le 10/12/2026 par téléphone, mêmes vols, dossier séparé (référence et n° de billet dans le 🔒 coffre). Émis au nom « Vincent Lefevre » (Vincent est son 3e prénom) : prendre sa pièce d'identité.
 - **Historique 2026** : Normandie / Étretat / Cerza Safari Lodge / Dieppe (août), Marseille TGV (août), Trouville-Deauville (juillet), Corfou Transavia & Sixt (mai), Bandol (mai), Marbella Vueling (mars) — références dans le 🔒 coffre.
 - **Ajout de voyage & Export `.ics`** : création de nouveaux voyages sauvegardés localement et export calendrier Apple/Google en 1 clic.
 
