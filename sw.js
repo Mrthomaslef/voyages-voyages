@@ -1,5 +1,5 @@
 // Garde la page et le coffre (toujours chiffré) sur le téléphone pour l'usage hors connexion. Réseau d'abord.
-const VERSION = "my42b35l";
+const VERSION = "my43v47k";
 const DOCS = ["carte-we-thomas","carte-we-marie","billet-1","billet-2","avantage-1-pdf","avantage-2-pdf","avantage-1-qr","avantage-2-qr","document-1"];
 const CACHE = "voyages-" + VERSION;
 self.addEventListener("install", (e) => {
